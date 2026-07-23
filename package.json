@@ -1,0 +1,21 @@
+{
+  "name": "gorest-api-cypress",
+  "version": "1.0.0",
+  "description": "Suite de testes de automacao de API (GoRest) com Cypress",
+  "private": true,
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:open": "cypress open",
+    "test:report:merge": "mochawesome-merge cypress/reports/.jsons/*.json > cypress/reports/report.json",
+    "posttest": "true"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "cypress": "^13.13.0",
+    "cypress-mochawesome-reporter": "^3.8.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
